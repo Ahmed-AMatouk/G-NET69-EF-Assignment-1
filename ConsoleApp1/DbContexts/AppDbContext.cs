@@ -10,7 +10,7 @@ namespace ConsoleApp1.DbContexts
     {
         protected override void OnConfiguring(DbContextOptionsBuilder OptionsBuilder)
         {
-            OptionsBuilder.UseSqlServer("Server:.;DataBase:bookstore;Trusted_Connection=True;TrustServerCertificate=True;");
+            OptionsBuilder.UseSqlServer("Server=.;DataBase=bookstore;Trusted_Connection=True;TrustServerCertificate=True;");
         }
         DbSet<Book> Books;
         DbSet<Author> Authors;
